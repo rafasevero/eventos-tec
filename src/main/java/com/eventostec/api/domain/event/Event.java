@@ -18,9 +18,6 @@ import java.util.UUID;
 //@Getter retorna o valor
 @NoArgsConstructor
 @AllArgsConstructor
-
-
-
 public class Event {
 
     @Id
@@ -34,51 +31,51 @@ public class Event {
     private Boolean remote;
     private Date date;
 
-    public String getTitle(){
+    public String getTitle() {
         return title;
     }
 
-    public void setTitle(String title){
+    public void setTitle(String title) {
         this.title = title;
     }
 
-    public String getDescription(){
+    public String getDescription() {
         return description;
     }
 
-    public void setDescription(String description){
+    public void setDescription(String description) {
         this.description = description;
     }
 
-    public String getImgUrl(){
+    public String getImgUrl() {
         return imgUrl;
     }
 
-    public void setImgUrl(String imgUrl){
+    public void setImgUrl(String imgUrl) {
         this.imgUrl = imgUrl;
     }
 
-    public String getEventUrl(){
+    public String getEventUrl() {
         return eventUrl;
     }
 
-    public void setEventUrlUrl(String eventUrl){
+    public void setEventUrl(String eventUrl) {
         this.eventUrl = eventUrl;
     }
 
-    public Boolean getRemote(){
+    public Boolean getRemote() {
         return remote;
     }
 
-    public void setRemote(Boolean remote){
+    public void setRemote(Boolean remote) {
         this.remote = remote;
     }
 
-    public Date getDate(){
-        return  date;
+    public Date getDate() {
+        return date;
     }
 
-    public void setDate(Date date){
+    public void setDate(Date date) {
         this.date = date;
     }
 

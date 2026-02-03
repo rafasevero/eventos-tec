@@ -1,4 +1,4 @@
-package com.eventostec.api.domain.addres;
+package com.eventostec.api.domain.address;
 
 
 import com.eventostec.api.domain.event.Event;
